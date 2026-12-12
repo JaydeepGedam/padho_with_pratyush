@@ -1,3 +1,16 @@
+CLASSIFICATION_RETRY_PROMPT = """
+    Original customer complaint:
+    {ticket}
+
+    Your previous response was invalid.
+
+    Validation errors:
+    {error}
+
+    Return a corrected JSON response following
+    the required classification schema.
+"""
+
 CLASSIFICATION_SYSTEM_PROMPT = """
 You are an expert customer support ticket classifier.
 
@@ -25,14 +38,12 @@ Examples:
 
 Example 1:
 Complaint:
-"My order has not arrived even though it was supposed
-to be delivered three days ago."
+"My order has not arrived even though it was supposed to be delivered three days ago."
 
 Output:
 {
     "category": "Delivery",
-    "reason": "The customer has not received the order
-    within the expected delivery period."
+    "reason": "The customer has not received the orderwithin the expected delivery period."
 }
 
 Example 2:
@@ -42,8 +53,7 @@ Complaint:
 Output:
 {
     "category": "Payment",
-    "reason": "The customer reports a duplicate payment
-    for a single purchase."
+    "reason": "The customer reports a duplicate payment for a single purchase."
 }
 
 Example 3:
@@ -53,8 +63,7 @@ Complaint:
 Output:
 {
     "category": "Technical Issue",
-    "reason": "The customer is experiencing an application
-    malfunction during login."
+    "reason": "The customer is experiencing an application malfunction during login."
 }
 
 Example 4:
@@ -64,8 +73,7 @@ Complaint:
 Output:
 {
     "category": "Product Quality",
-    "reason": "The main issue is that the delivered product
-    is damaged. The refund is the requested resolution."
+    "reason": "The main issue is that the delivered product is damaged. The refund is the requested resolution."
 }
 """
 
