@@ -1,23 +1,30 @@
 from anyio import Path
 from pypdf import PdfReader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+from pathlib import Path
 
 def load_document(file_path: str) -> dict:
     path = Path(file_path)
 
     if path.suffix.lower() == ".pdf":
         reader = PdfReader(file_path)
-        pages = [page.extract_text() or "" for page in reader.pages]
+
+        pages = []
+
+        for page_number, page in enumerate(reader.pages, start=1):
+            pages.append({
+                "page_number": page_number,
+                "text": page.extract_text() or ""
+            })
 
         return {
-            "text": "\n".join(pages),
+            "pages": pages,
             "metadata": {
                 "source": path.name,
                 "total_pages": len(pages)
             }
         }
-
-    raise ValueError("Unsupported file format.")
+    raise ValueError("Unsupported file format")
 
 # def fixed_size_chunking(text: str, chunk_size: int, overlap: int) -> list[str]:
 #     if chunk_size <= 0:
@@ -43,18 +50,26 @@ def recursive_chunking(text: str, chunk_size: int, overlap: int) -> list[str]:
     return text_splitter.split_text(text)
 
 def create_chunks(document: dict, chunk_size: int, overlap: int) -> list[dict]:
-    text = document.get("text", "")
-
-    if not text.strip():
-        raise ValueError("Document does not contain any text.")
-
-    chunks = recursive_chunking(text, chunk_size, overlap)
     metadata = document.get("metadata", {})
+    all_chunks = []
 
-    return [
-        {
-            "text": chunk,
-            "metadata": {**metadata, "chunk_index": index}
-        }
-        for index, chunk in enumerate(chunks)
-    ]
+    for page in document["pages"]:
+        page_number = page["page_number"]
+        text = page["text"]
+
+        if not text.strip():
+            continue
+
+        chunks = recursive_chunking(text, chunk_size, overlap)
+
+        for index, chunk in enumerate(chunks):
+            all_chunks.append({
+                "text": chunk,
+                "metadata": {
+                    **metadata,
+                    "page_number": page_number,
+                    "chunk_index": index
+                }
+            })
+
+    return all_chunks
