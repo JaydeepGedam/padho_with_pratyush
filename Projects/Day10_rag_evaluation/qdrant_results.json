@@ -1,0 +1,182 @@
+[
+    {
+        "question": "What is the main objective of Day 6?",
+        "retrieved_chunk_ids": [
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "b3d910e7-b184-4e1a-a391-1d946872399e",
+            "fa1a449f-58f3-4c0e-a230-ddf37d913305"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What example demonstrates semantic search in the Day 6 project?",
+        "retrieved_chunk_ids": [
+            "e809158b-5d89-4f6b-817b-d7b1b0b26d2b",
+            "19500a52-0a5f-46dd-ba67-86e83848ea96",
+            "a8ee6052-7a2c-4217-95c6-062eb8c9ef3e"
+        ],
+        "answer": "The Day\u202f6 project demonstrates semantic search with the example where the stored FAQ question **\u201cHow can I reset my password?\u201d** is correctly matched to the query **\u201cI forgot my login credentials.\u201d**."
+    },
+    {
+        "question": "Which concepts should be practiced in the Smart FAQ Search Engine project?",
+        "retrieved_chunk_ids": [
+            "19500a52-0a5f-46dd-ba67-86e83848ea96",
+            "a8ee6052-7a2c-4217-95c6-062eb8c9ef3e",
+            "e809158b-5d89-4f6b-817b-d7b1b0b26d2b"
+        ],
+        "answer": "The Smart FAQ Search Engine project is meant for practicing:\n\n- **Embedding generation**  \n- **Vector similarity** (including **cosine similarity**)  \n- **Semantic search** (and comparing it with keyword search)"
+    },
+    {
+        "question": "What should be built on Day 7?",
+        "retrieved_chunk_ids": [
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "5db8b5cc-2754-4d90-a2a0-80610e960a34",
+            "baf39b8a-c9c6-4afd-ad6c-d43f146e380f"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "Which chunking techniques should be compared on Day 7?",
+        "retrieved_chunk_ids": [
+            "61318bcd-aa2e-4a6b-af8d-1e67f134158d",
+            "646f9b01-5b77-462f-b157-212523a32a6d",
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a"
+        ],
+        "answer": "The Day\u202f7 challenge asks you to compare **fixed\u2011size chunking** with **recursive chunking** on the same document."
+    },
+    {
+        "question": "What chunking concepts are included in Day 7 practice?",
+        "retrieved_chunk_ids": [
+            "61318bcd-aa2e-4a6b-af8d-1e67f134158d",
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "ac2cf58c-0710-44b4-bb39-939b8d94d8e9"
+        ],
+        "answer": "The Day\u202f7 practice includes the following chunking concepts:\n\n- Chunk size  \n- Chunk overlap  \n- Recursive splitting  \n- Metadata handling  \n- Token\u2011based splitting"
+    },
+    {
+        "question": "What is the main problem to solve on Day 8?",
+        "retrieved_chunk_ids": [
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "fa1a449f-58f3-4c0e-a230-ddf37d913305",
+            "c528c1dd-152e-4304-b153-833333d2e19e"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What should the Day 8 vector database module support?",
+        "retrieved_chunk_ids": [
+            "a2f16f9f-28da-41b3-bd09-ab7dc9036b07",
+            "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+            "0d4f3a3b-1f4d-4920-835d-abf79f302464"
+        ],
+        "answer": "The Day\u202f8 vector\u2011database module should be able to:\n\n* Create and manage Qdrant collections.  \n* Upsert points that contain the document embeddings **and** associated metadata (payloads).  \n* Perform similarity searches on the stored embeddings.  \n* Filter search results by metadata \u2013 for example, retrieve only the documents that belong to a particular user.  \n* Persist the data locally (using Qdrant\u2019s local mode or Docker) so the collection remains available across runs."
+    },
+    {
+        "question": "What is the moderate challenge for the Day 8 project?",
+        "retrieved_chunk_ids": [
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "fa1a449f-58f3-4c0e-a230-ddf37d913305",
+            "e1a5790c-12f2-4d92-a132-96675b9ca311"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "Which infrastructure options are suggested to avoid paid infrastructure for the Day 8 project?",
+        "retrieved_chunk_ids": [
+            "b3d910e7-b184-4e1a-a391-1d946872399e",
+            "4038fdd0-cd88-44c5-8c02-8ab7c7f05f1a",
+            "a6b3839e-ac98-495f-8718-ec0b36a72475"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What is the Day 8 project deliverable?",
+        "retrieved_chunk_ids": [
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "b3d910e7-b184-4e1a-a391-1d946872399e"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What is the problem statement for Day 9?",
+        "retrieved_chunk_ids": [
+            "b0ef4687-8439-4ebf-924e-ae279beb15b8",
+            "fa1a449f-58f3-4c0e-a230-ddf37d913305",
+            "ec2b294e-f40f-44b9-9568-8b089388ef45"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What are the main steps in the Day 9 RAG pipeline?",
+        "retrieved_chunk_ids": [
+            "d74ca7ea-eaf1-41ed-9c38-d74d4d45f777",
+            "e1a5790c-12f2-4d92-a132-96675b9ca311",
+            "646f9b01-5b77-462f-b157-212523a32a6d"
+        ],
+        "answer": "The Day\u202f9 RAG pipeline consists of the following steps, as described in the provided documents:\n\n1. **Create a test set** \u2013 generate 20 question/expected\u2011answer pairs for Day\u202f9.  \n2. **Run retrieval** \u2013 retrieve documents for each question and check whether the correct documents are returned.  \n3. **Evaluate answers** \u2013 assess the relevance and faithfulness of the generated answers against the retrieved context.  \n4. **Measure retrieval performance** \u2013 compute precision, recall, and mean reciprocal rank (MRR).  \n5. **Experiment with parameters** \u2013 vary chunk size and the top\u2011k number of retrieved passages and compare the results.  \n6. **Report findings** \u2013 produce a report that shows where the RAG system succeeds and where it fails."
+    },
+    {
+        "question": "What should the Day 9 chatbot do when the answer is not present in the document?",
+        "retrieved_chunk_ids": [
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "963cd136-a5ac-4748-a1e7-0f0291e6c7d9",
+            "2f062295-d6d4-4668-a309-5b6d027f84fb"
+        ],
+        "answer": "If the answer is not present in the document, the Day\u202f9 chatbot should explicitly say that it does not know."
+    },
+    {
+        "question": "Which concepts are practiced in the complete RAG pipeline project?",
+        "retrieved_chunk_ids": [
+            "646f9b01-5b77-462f-b157-212523a32a6d",
+            "2f062295-d6d4-4668-a309-5b6d027f84fb",
+            "963cd136-a5ac-4748-a1e7-0f0291e6c7d9"
+        ],
+        "answer": "The complete RAG pipeline project practices the following concepts:\n\n- Retrieval  \n- Context construction  \n- Grounded generation  \n- Source attribution"
+    },
+    {
+        "question": "What is the Day 9 project deliverable?",
+        "retrieved_chunk_ids": [
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "b3d910e7-b184-4e1a-a391-1d946872399e"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "What should be created for Day 10?",
+        "retrieved_chunk_ids": [
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+            "a2f16f9f-28da-41b3-bd09-ab7dc9036b07"
+        ],
+        "answer": "I don't know. The provided documents do not contain this information."
+    },
+    {
+        "question": "Which topics are listed as essential priorities for AI application development?",
+        "retrieved_chunk_ids": [
+            "5db8b5cc-2754-4d90-a2a0-80610e960a34",
+            "baf39b8a-c9c6-4afd-ad6c-d43f146e380f",
+            "e3cb755c-c3c3-40e2-a6ce-bcb4aa9ad0f9"
+        ],
+        "answer": "The essential priority topics listed are:\n\n- LLM API, prompting and parameters  \n- Pydantic and structured outputs  \n- Function calling  \n- Embeddings and semantic search  \n- Chunking and vector databases  \n- Retrieval\u2011augmented generation (RAG)  \n- LangGraph and state management"
+    },
+    {
+        "question": "Why are multi-agent systems considered a lower priority?",
+        "retrieved_chunk_ids": [
+            "4038fdd0-cd88-44c5-8c02-8ab7c7f05f1a",
+            "baf39b8a-c9c6-4afd-ad6c-d43f146e380f",
+            "c528c1dd-152e-4304-b153-833333d2e19e"
+        ],
+        "answer": "Multi\u2011agent systems are a lower priority because you should first master building a reliable single\u2011agent workflow\u2014learning to use tools, manage state, and evaluate outputs. Adding more agents does not automatically improve a system, and complex multi\u2011agent setups can introduce unnecessary difficulty before the fundamentals are solid."
+    },
+    {
+        "question": "What are the recommended activities in the two-hour daily learning structure?",
+        "retrieved_chunk_ids": [
+            "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+            "baf39b8a-c9c6-4afd-ad6c-d43f146e380f",
+            "e3cb755c-c3c3-40e2-a6ce-bcb4aa9ad0f9"
+        ],
+        "answer": "The two\u2011hour daily learning structure is divided into five sequential activities:\n\n| Time | Activity | What to do |\n|------|----------|------------|\n| 0\u202f\u2013\u202f15\u202fmin | **Recall** | Recall concepts from memory; avoid immediately reopening the videos. |\n| 15\u202f\u2013\u202f30\u202fmin | **Design** | Understand requirements, sketch the flow, and decide the data structures. |\n| 30\u202f\u2013\u202f90\u202fmin | **Build** | Implement and debug the core functionality. |\n| 90\u202f\u2013\u202f110\u202fmin | **Test** | Test edge cases, failures, and unexpected inputs; improve the implementation. |\n| 110\u202f\u2013\u202f120\u202fmin | **Review** | Explain the code aloud or in writing and document what you learned. |"
+    }
+]

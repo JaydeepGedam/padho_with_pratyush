@@ -1,0 +1,149 @@
+
+[
+  {
+    "question": "What is the main objective of Day 6?",
+    "expected_answer": "Build a Smart FAQ Search Engine that finds the most relevant answer from a set of FAQs.",
+    "relevant_chunk_ids": [
+      "19500a52-0a5f-46dd-ba67-86e83848ea96"
+    ]
+  },
+  {
+    "question": "What example demonstrates semantic search in the Day 6 project?",
+    "expected_answer": "A stored question such as 'How can I reset my password?' should match a differently worded query such as 'I forgot my login credentials.'",
+    "relevant_chunk_ids": [
+      "19500a52-0a5f-46dd-ba67-86e83848ea96"
+    ]
+  },
+  {
+    "question": "Which concepts should be practiced in the Smart FAQ Search Engine project?",
+    "expected_answer": "Embedding generation, vector similarity, cosine similarity, and semantic search.",
+    "relevant_chunk_ids": [
+      "19500a52-0a5f-46dd-ba67-86e83848ea96",
+      "e809158b-5d89-4f6b-817b-d7b1b0b26d2b"
+    ]
+  },
+  {
+    "question": "What should be built on Day 7?",
+    "expected_answer": "A Document Preparation Engine that loads a large PDF or TXT file, extracts text, splits it into configurable chunks, supports overlap, and preserves document metadata.",
+    "relevant_chunk_ids": [
+      "61318bcd-aa2e-4a6b-af8d-1e67f134158d"
+    ]
+  },
+  {
+    "question": "Which chunking techniques should be compared on Day 7?",
+    "expected_answer": "Fixed-size chunking and recursive chunking should be compared on the same document.",
+    "relevant_chunk_ids": [
+      "61318bcd-aa2e-4a6b-af8d-1e67f134158d"
+    ]
+  },
+  {
+    "question": "What chunking concepts are included in Day 7 practice?",
+    "expected_answer": "Chunk size, chunk overlap, recursive splitting, metadata, and token-based splitting.",
+    "relevant_chunk_ids": [
+      "61318bcd-aa2e-4a6b-af8d-1e67f134158d"
+    ]
+  },
+  {
+    "question": "What is the main problem to solve on Day 8?",
+    "expected_answer": "Build a Knowledge Storage System using a vector database.",
+    "relevant_chunk_ids": [
+      "ac2cf58c-0710-44b4-bb39-939b8d94d8e9"
+    ]
+  },
+  {
+    "question": "What should the Day 8 vector database module support?",
+    "expected_answer": "Search, filtering, and persistence.",
+    "relevant_chunk_ids": [
+      "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+      "0d4f3a3b-1f4d-4920-835d-abf79f302464"
+    ]
+  },
+  {
+    "question": "What is the moderate challenge for the Day 8 project?",
+    "expected_answer": "Store documents for different users and retrieve only the requesting user's documents.",
+    "relevant_chunk_ids": [
+      "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+      "0d4f3a3b-1f4d-4920-835d-abf79f302464"
+    ]
+  },
+  {
+    "question": "Which infrastructure options are suggested to avoid paid infrastructure for the Day 8 project?",
+    "expected_answer": "Qdrant local mode or Docker.",
+    "relevant_chunk_ids": [
+      "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+      "0d4f3a3b-1f4d-4920-835d-abf79f302464"
+    ]
+  },
+  {
+    "question": "What is the Day 8 project deliverable?",
+    "expected_answer": "A reusable vector database module.",
+    "relevant_chunk_ids": [
+      "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+      "0d4f3a3b-1f4d-4920-835d-abf79f302464"
+    ]
+  },
+  {
+    "question": "What is the problem statement for Day 9?",
+    "expected_answer": "Build a Personal Document Chatbot.",
+    "relevant_chunk_ids": [
+      "963cd136-a5ac-4748-a1e7-0f0291e6c7d9"
+    ]
+  },
+  {
+    "question": "What are the main steps in the Day 9 RAG pipeline?",
+    "expected_answer": "Load a document, split it into chunks, generate embeddings, store the chunks in Qdrant, retrieve relevant chunks, send the context to an LLM, and answer with source references.",
+    "relevant_chunk_ids": [
+      "963cd136-a5ac-4748-a1e7-0f0291e6c7d9",
+      "2f062295-d6d4-4668-a309-5b6d027f84fb"
+    ]
+  },
+  {
+    "question": "What should the Day 9 chatbot do when the answer is not present in the document?",
+    "expected_answer": "It should explicitly say that it does not know.",
+    "relevant_chunk_ids": [
+      "2f062295-d6d4-4668-a309-5b6d027f84fb"
+    ]
+  },
+  {
+    "question": "Which concepts are practiced in the complete RAG pipeline project?",
+    "expected_answer": "Retrieval, context construction, grounded generation, and source attribution.",
+    "relevant_chunk_ids": [
+      "2f062295-d6d4-4668-a309-5b6d027f84fb"
+    ]
+  },
+  {
+    "question": "What is the Day 9 project deliverable?",
+    "expected_answer": "An end-to-end RAG application.",
+    "relevant_chunk_ids": [
+      "2f062295-d6d4-4668-a309-5b6d027f84fb"
+    ]
+  },
+  {
+    "question": "What should be created for Day 10?",
+    "expected_answer": "A RAG Quality Testing Framework with 20 question and expected-answer pairs for Day 9, and tests for the RAG application.",
+    "relevant_chunk_ids": [
+      "646f9b01-5b77-462f-b157-212523a32a6d"
+    ]
+  },
+  {
+    "question": "Which topics are listed as essential priorities for AI application development?",
+    "expected_answer": "LLM API, prompting and parameters; Pydantic and structured outputs; function calling; embeddings and semantic search; chunking and vector databases; RAG; LangGraph and state management.",
+    "relevant_chunk_ids": [
+      "5db8b5cc-2754-4d90-a2a0-80610e960a34"
+    ]
+  },
+  {
+    "question": "Why are multi-agent systems considered a lower priority?",
+    "expected_answer": "Because a reliable single agent, tool use, state management, and output evaluation should be established first. Adding more agents does not automatically make a system better.",
+    "relevant_chunk_ids": [
+      "4038fdd0-cd88-44c5-8c02-8ab7c7f05f1a"
+    ]
+  },
+  {
+    "question": "What are the recommended activities in the two-hour daily learning structure?",
+    "expected_answer": "Spend 0–15 minutes recalling concepts, 15–30 minutes designing, 30–90 minutes building, 90–110 minutes testing, and 110–120 minutes reviewing.",
+    "relevant_chunk_ids": [
+      "440234ef-9393-4f47-8eeb-4a1dd0d42b1a"
+    ]
+  }
+]

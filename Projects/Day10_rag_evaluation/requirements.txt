@@ -1,0 +1,7 @@
+qdrant-client
+sentence-transformers
+numpy
+pypdf
+langchain_text_splitters
+python-dotenv
+groq

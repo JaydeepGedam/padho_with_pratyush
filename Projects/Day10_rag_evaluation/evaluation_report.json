@@ -1,0 +1,130 @@
+{
+    "summary": {
+        "total_questions": 20,
+        "average_precision": 0.2,
+        "average_recall": 0.5,
+        "mrr": 0.39166666666666666
+    },
+    "question_results": [
+        {
+            "question": "What is the main objective of Day 6?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What example demonstrates semantic search in the Day 6 project?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "question": "Which concepts should be practiced in the Smart FAQ Search Engine project?",
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What should be built on Day 7?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "Which chunking techniques should be compared on Day 7?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What chunking concepts are included in Day 7 practice?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What is the main problem to solve on Day 8?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What should the Day 8 vector database module support?",
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "question": "What is the moderate challenge for the Day 8 project?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "Which infrastructure options are suggested to avoid paid infrastructure for the Day 8 project?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What is the Day 8 project deliverable?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What is the problem statement for Day 9?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What are the main steps in the Day 9 RAG pipeline?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What should the Day 9 chatbot do when the answer is not present in the document?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 0.3333333333333333
+        },
+        {
+            "question": "Which concepts are practiced in the complete RAG pipeline project?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "question": "What is the Day 9 project deliverable?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "What should be created for Day 10?",
+            "precision": 0.0,
+            "recall": 0.0,
+            "reciprocal_rank": 0.0
+        },
+        {
+            "question": "Which topics are listed as essential priorities for AI application development?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "Why are multi-agent systems considered a lower priority?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "question": "What are the recommended activities in the two-hour daily learning structure?",
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "reciprocal_rank": 1.0
+        }
+    ]
+}

@@ -1,0 +1,302 @@
+[
+    {
+        "uuid": "0d4f3a3b-1f4d-4920-835d-abf79f302464",
+        "chunk_index": 2,
+        "text": "search, filtering and persistence.\nModerate challenge: Store documents for different users and retrieve only the requesting user's documents.\nDeliverable: A reusable vector database module.\nUse Qdrant local mode or Docker to avoid paid infrastructure.\nDay 9 \u2014 December 17 | Complete RAG pipeline | Moderate\nProblem: Personal Document Chatbot\nLoad a document, split it into chunks, generate embeddings, store in Qdrant, retrieve relevant chunks, send context to\nan LLM and answer with source",
+        "page_number": 4
+    },
+    {
+        "uuid": "16d1f130-f684-488d-87b3-4c77770da249",
+        "chunk_index": 2,
+        "text": "for API keys.\n8. Include test cases.\n# How I Want You To Help\n1. First explain the problem and requirements.\n2. Suggest the architecture and folder structure.\n3. Identify the important concepts I need to implement.\n4. Do NOT immediately generate the complete solution.\n5. Give me hints and implementation steps.\n6. Let me attempt the code.\n7. Review my implementation and identify bugs.\n8. Suggest improvements without rewriting everything.\n9. Finally, give me edge cases to test.\n# Learning",
+        "page_number": 6
+    },
+    {
+        "uuid": "19500a52-0a5f-46dd-ba67-86e83848ea96",
+        "chunk_index": 4,
+        "text": "| December 14\u201318\nLearn to retrieve relevant information from your own data rather than relying only on the LLM's internal knowledge.\nDay 6 \u2014 December 14 | Embeddings and semantic search | Beginner\nProblem: Smart FAQ Search Engine\nGiven 50 FAQs, find the most relevant answer. Example: stored question 'How can I reset my password?' should match\n'I forgot my login credentials.'\nPractice: Embedding generation, vector similarity, cosine similarity and semantic search.\nModerate challenge: Compare",
+        "page_number": 3
+    },
+    {
+        "uuid": "2f062295-d6d4-4668-a309-5b6d027f84fb",
+        "chunk_index": 3,
+        "text": "store in Qdrant, retrieve relevant chunks, send context to\nan LLM and answer with source references.\nPractice: Retrieval, context construction, grounded generation and source attribution.\nModerate challenge: If the answer is not present in the document, the chatbot should explicitly say it does not know.\nDeliverable: An end-to-end RAG application.\nDay 10 \u2014 December 18 | RAG evaluation | Moderate\nProblem: RAG Quality Testing Framework\nCreate 20 question/expected-answer pairs for Day 9 and test",
+        "page_number": 4
+    },
+    {
+        "uuid": "3c5d9da4-47c0-48ce-bbbd-e7a1104d333d",
+        "chunk_index": 2,
+        "text": "base, calculate, read text files and summarize findings. It should\nchoose tools based on the request.\nPractice: Agent loop, tool selection, observations, stopping conditions and error handling.\nModerate challenge: Add maximum iteration limits, tool failure handling and execution logs.\nDeliverable: A reliable single-agent application. Focus on reliability, not adding unnecessary tools.\nDay 14 \u2014 December 22 | MCP | Moderate\nProblem: Build Your Own MCP Server\nCreate a local MCP server exposing",
+        "page_number": 5
+    },
+    {
+        "uuid": "4038fdd0-cd88-44c5-8c02-8ab7c7f05f1a",
+        "chunk_index": 1,
+        "text": "and state management.\nHigh Prompt chaining and streaming; FastAPI integration; agent evaluation and reliability.\nMedium MCP; multi-agent systems.\nWhy multi-agent systems are lower priority\nDo not build complex multi-agent systems before you can reliably build a single agent, use tools, manage state and\nevaluate outputs. More agents do not automatically make a system better.\n2. Daily two-hour structure\nTime Activity What to do\n0\u201315 min Recall Recall concepts from memory. Avoid immediately",
+        "page_number": 2
+    },
+    {
+        "uuid": "440234ef-9393-4f47-8eeb-4a1dd0d42b1a",
+        "chunk_index": 2,
+        "text": "structure\nTime Activity What to do\n0\u201315 min Recall Recall concepts from memory. Avoid immediately reopening the videos.\n15\u201330 min Design Understand requirements, sketch the flow and decide the data structures.\n30\u201390 min Build Implement and debug the core functionality.\n90\u2013110 min Test Test edge cases, failures and unexpected inputs; improve the implementation.\n110\u2013120 min Review Explain the code aloud or in writing and document what you learned.\n3. The 15-day roadmap\nStage 1 \u2014 LLM application",
+        "page_number": 2
+    },
+    {
+        "uuid": "5ba19942-27f1-43d7-90fa-8825f1a53ebb",
+        "chunk_index": 3,
+        "text": "December 22 | MCP | Moderate\nProblem: Build Your Own MCP Server\nCreate a local MCP server exposing get_current_date, calculate_sum and search_notes, then connect an MCP client\nand invoke the tools.\nPractice: MCP server/client, tools, schemas, discovery and invocation.\nModerate challenge: Connect the server to a separate client application and understand how the protocol separates\ntool provider from AI application.\nDeliverable: A working local MCP server and client.\nDay 15 \u2014 December 23 |",
+        "page_number": 5
+    },
+    {
+        "uuid": "5db8b5cc-2754-4d90-a2a0-80610e960a34",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 2\n1. Topics to prioritize\nDo not spend equal time on every topic from the playlist. Prioritize the building blocks used repeatedly in real AI\napplications.\nPriority Topics\nEssential LLM API, prompting and parameters; Pydantic and structured outputs; function calling; embeddings and semantic search; chunking and vector databases; RAG; LangGraph and state management.\nHigh Prompt chaining and streaming; FastAPI integration; agent evaluation and",
+        "page_number": 2
+    },
+    {
+        "uuid": "61318bcd-aa2e-4a6b-af8d-1e67f134158d",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 4\nDay 7 \u2014 December 15 | Document loading and chunking | Beginner \u2192 Moderate\nProblem: Document Preparation Engine\nLoad a large PDF or TXT file, extract text, split it into configurable chunks, support overlap and preserve document\nmetadata.\nPractice: Chunk size, chunk overlap, recursive splitting, metadata and token-based splitting.\nModerate challenge: Compare fixed-size and recursive chunking on the same document.\nDeliverable: A reusable",
+        "page_number": 4
+    },
+    {
+        "uuid": "622aa59c-d7ed-4326-8ca9-b06124f2c1b6",
+        "chunk_index": 1,
+        "text": "developer problems rather than create\nanother generic chatbot.\n6. Daily completion checklist\n\u007f I implemented the core functionality myself.\n\u007f I can explain the architecture without referring to Claude.\n\u007f I handled at least three edge cases.\n\u007f I tested the application independently.\n\u007f I documented what I learned and what I could not understand.\nA day is not complete just because the code runs. You should be able to explain it and reproduce the important parts.\n7. Final assessment \u2014 December",
+        "page_number": 7
+    },
+    {
+        "uuid": "6356e49b-114a-4b50-a9f8-d6561e012e37",
+        "chunk_index": 5,
+        "text": "fixes and learning material. Features: semantic search, RAG question\nanswering, related-note recommendations, source citations and user-specific knowledge storage. Skills: embeddings,\nQdrant, RAG and FastAPI.\nBugPilot \u2014 AI Debugging Assistant",
+        "page_number": 6
+    },
+    {
+        "uuid": "646f9b01-5b77-462f-b157-212523a32a6d",
+        "chunk_index": 4,
+        "text": "RAG Quality Testing Framework\nCreate 20 question/expected-answer pairs for Day 9 and test whether the right documents are retrieved and whether\nanswers are relevant and supported by context.\nPractice: Retrieval precision/recall, MRR, faithfulness, answer relevance and evaluation datasets.\nModerate challenge: Change chunk size and top-k values and compare the results.\nDeliverable: A report showing where the RAG system succeeds and fails.\nStage 3 \u2014 Agent engineering | December 19\u201323\nBuild",
+        "page_number": 4
+    },
+    {
+        "uuid": "70b6ab97-d460-46f3-bda5-96d4802927fa",
+        "chunk_index": 3,
+        "text": "endpoints, conversation IDs, basic chat history and streaming\nresponses.\nPractice: FastAPI routes, request/response models, async functions, streaming responses and Server-Sent Events\n(SSE).\nModerate challenge: Maintain separate conversation histories for multiple users.\nDeliverable: A working API that streams responses.\nKeep this as an independently runnable mini-project.\nStage 2 \u2014 RAG engineering | December 14\u201318\nLearn to retrieve relevant information from your own data rather than relying",
+        "page_number": 3
+    },
+    {
+        "uuid": "739a1137-3c87-4a2b-9327-6a69c5fff830",
+        "chunk_index": 3,
+        "text": "through FastAPI and test it.\n8. Rules for the 15 days\n\u007f No tutorial watching. Use official documentation when needed.\n\u007f Do not copy-paste Claude's entire implementation.\n\u007f Do not move to the next day's task without making a serious attempt at the current one.\n\u007f If stuck for 20 minutes, ask Claude for a hint rather than the complete solution.\n\u007f Maintain a list of bugs you encountered and how you fixed them.\n\u007f Push your code to GitHub daily.\n\u007f Prioritize reliable single-agent workflows before",
+        "page_number": 7
+    },
+    {
+        "uuid": "79022687-4aaa-451f-b75b-294be4d73023",
+        "chunk_index": 2,
+        "text": "code over watching\nmore tutorials. Do not confuse generated code that runs with skills you can reproduce independently.",
+        "page_number": 1
+    },
+    {
+        "uuid": "83d90445-8409-4ed7-9c0e-18ae8f44e720",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 7\nInput a Python error and related code. The system identifies a probable root cause, searches previous verified fixes,\nsuggests debugging steps, proposes a fix and runs tests in a controlled environment. Skills: agents, tool calling, RAG,\nLangGraph and evaluation.\nThese are optional extensions, not extra mandatory assignments. They are intended to solve developer problems rather than create\nanother generic chatbot.\n6. Daily completion checklist\n\u007f I",
+        "page_number": 7
+    },
+    {
+        "uuid": "8b1a08f5-615e-4837-b7d2-d84fe1f3c768",
+        "chunk_index": 1,
+        "text": "and resuming execution.\nModerate challenge: Reject destructive SQL operations and retry invalid SQL generation.\nDeliverable: A SQL assistant with human-in-the-loop execution.\nUse SQLite with a sample database. Never give the agent unrestricted database access.\nDay 13 \u2014 December 21 | AI agents and reliability | Moderate\nProblem: Research Assistant Agent\nGive the agent tools to search a local knowledge base, calculate, read text files and summarize findings. It should\nchoose tools based on the",
+        "page_number": 5
+    },
+    {
+        "uuid": "8e76360c-5463-44c0-b514-602aba5de37f",
+        "chunk_index": 2,
+        "text": "and get_highest_category(); learn tool schemas,\ntool execution and returning tool results to the LLM.\nModerate challenge: Let the LLM select tools and support multiple sequential tool calls.\nDeliverable: A working tool-calling assistant.\nDay 5 \u2014 December 13 | Streaming and FastAPI | Moderate\nProblem: Weekend mini-project: Streaming AI Assistant API\nBuild a FastAPI backend with /chat and /chat/stream endpoints, conversation IDs, basic chat history and streaming\nresponses.\nPractice: FastAPI",
+        "page_number": 3
+    },
+    {
+        "uuid": "8f67d6d6-f2a9-4b29-ab16-8f7c4c89e882",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 7\nInput a Python error and related code. The system identifies a probable root cause, searches previous verified fixes,\nsuggests debugging steps, proposes a fix and runs tests in a controlled environment. Skills: agents, tool calling, RAG,\nLangGraph and evaluation.\nThese are optional extensions, not extra mandatory assignments. They are intended to solve developer problems rather than create\nanother generic chatbot.\n6. Daily completion checklist\n\u007f I implemented the core functionality myself.\n\u007f I can explain the architecture without referring to Claude.\n\u007f I handled at least three edge cases.\n\u007f I tested the application independently.\n\u007f I documented what I learned and what I could not understand.\nA day is not complete just because the code runs. You should be able to explain it and reproduce the important parts.\n7. Final assessment \u2014 December 23\nAbility Expected outcome\nLLM applications Build an application using an LLM API from scratch.\nRAG",
+        "page_number": 7
+    },
+    {
+        "uuid": "963cd136-a5ac-4748-a1e7-0f0291e6c7d9",
+        "chunk_index": 1,
+        "text": "and persistence.\nModerate challenge: Store documents for different users and retrieve only the requesting user's documents.\nDeliverable: A reusable vector database module.\nUse Qdrant local mode or Docker to avoid paid infrastructure.\nDay 9 \u2014 December 17 | Complete RAG pipeline | Moderate\nProblem: Personal Document Chatbot\nLoad a document, split it into chunks, generate embeddings, store in Qdrant, retrieve relevant chunks, send context to\nan LLM and answer with source references.\nPractice: Retrieval, context construction, grounded generation and source attribution.\nModerate challenge: If the answer is not present in the document, the chatbot should explicitly say it does not know.\nDeliverable: An end-to-end RAG application.\nDay 10 \u2014 December 18 | RAG evaluation | Moderate\nProblem: RAG Quality Testing Framework\nCreate 20 question/expected-answer pairs for Day 9 and test whether the right documents are retrieved and whether\nanswers are relevant and supported by context.\nPractice:",
+        "page_number": 4
+    },
+    {
+        "uuid": "a2f16f9f-28da-41b3-bd09-ab7dc9036b07",
+        "chunk_index": 1,
+        "text": "structure\nTime Activity What to do\n0\u201315 min Recall Recall concepts from memory. Avoid immediately reopening the videos.\n15\u201330 min Design Understand requirements, sketch the flow and decide the data structures.\n30\u201390 min Build Implement and debug the core functionality.\n90\u2013110 min Test Test edge cases, failures and unexpected inputs; improve the implementation.\n110\u2013120 min Review Explain the code aloud or in writing and document what you learned.\n3. The 15-day roadmap\nStage 1 \u2014 LLM application engineering | December 9\u201313\nBuild confidence with LLM APIs, structured data, prompt pipelines, tools and streaming APIs.\nDay 1 \u2014 December 9 | LLM API fundamentals | Beginner\nProblem: Smart Text Processing Engine\nInput text and perform summarization, sentiment analysis, language detection and rewriting.\nPractice: OpenAI/Groq SDK, system and user messages, temperature, max tokens and API error handling.\nModerate challenge: Create a configurable model client that switches between tasks without",
+        "page_number": 2
+    },
+    {
+        "uuid": "a6b3839e-ac98-495f-8718-ec0b36a72475",
+        "chunk_index": 2,
+        "text": "application.\nDeliverable: A working local MCP server and client.\nDay 15 \u2014 December 23 | Integration and assessment | Moderate \u2192 Challenging\nProblem: AI Knowledge Assistant API\nCombine FastAPI, Qdrant RAG, LangGraph routing, calculation tool calling, Pydantic structured responses and source\nreferences.\nPractice: Integration, error handling, logging and independent testing.\nModerate challenge: Make the components work correctly together; do not add multi-agent architecture just to make it\nlook advanced.\nDeliverable: A working, independently runnable AI application.",
+        "page_number": 5
+    },
+    {
+        "uuid": "a8ee6052-7a2c-4217-95c6-062eb8c9ef3e",
+        "chunk_index": 4,
+        "text": "Attempt the implementation yourself.\n\u007f If stuck, request a hint or a focused explanation.\n\u007f If Claude provides code, understand every function and rewrite the important parts without looking.\n\u007f Test the implementation independently and ask Claude to review specific issues.\n5. Optional weekend mini-projects\nRecallBox \u2014 Personal Knowledge Retrieval Engine\nA system for saving notes, technical errors, fixes and learning material. Features: semantic search, RAG question\nanswering, related-note",
+        "page_number": 6
+    },
+    {
+        "uuid": "ac2cf58c-0710-44b4-bb39-939b8d94d8e9",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 4\nDay 7 \u2014 December 15 | Document loading and chunking | Beginner \u2192 Moderate\nProblem: Document Preparation Engine\nLoad a large PDF or TXT file, extract text, split it into configurable chunks, support overlap and preserve document\nmetadata.\nPractice: Chunk size, chunk overlap, recursive splitting, metadata and token-based splitting.\nModerate challenge: Compare fixed-size and recursive chunking on the same document.\nDeliverable: A reusable document_processor.py.\nDay 8 \u2014 December 16 | Qdrant and vector databases | Moderate\nProblem: Personal Knowledge Storage System\nCreate a Qdrant collection, store document embeddings and metadata, search similar documents and filter results by\nmetadata.\nPractice: Collections, points, payloads, upsert, search, filtering and persistence.\nModerate challenge: Store documents for different users and retrieve only the requesting user's documents.\nDeliverable: A reusable vector database module.\nUse Qdrant local mode",
+        "page_number": 4
+    },
+    {
+        "uuid": "b0ef4687-8439-4ebf-924e-ae279beb15b8",
+        "chunk_index": 1,
+        "text": "...\n\u25a0\u25a0\u25a0 Day15-Final-Project/\nReusable prompt.md template\n# Problem Statement\n[Paste today's problem statement]\n# My Requirements\n1. Use Python.\n2. Use the relevant frameworks and libraries.\n3. Follow clean code principles.\n4. Keep the implementation beginner-friendly but production-conscious.\n5. Separate business logic from API/LLM logic.\n6. Add proper error handling.\n7. Use environment variables for API keys.\n8. Include test cases.\n# How I Want You To Help\n1. First explain the problem and",
+        "page_number": 6
+    },
+    {
+        "uuid": "b3d910e7-b184-4e1a-a391-1d946872399e",
+        "chunk_index": 3,
+        "text": "aloud or in writing and document what you learned.\n3. The 15-day roadmap\nStage 1 \u2014 LLM application engineering | December 9\u201313\nBuild confidence with LLM APIs, structured data, prompt pipelines, tools and streaming APIs.\nDay 1 \u2014 December 9 | LLM API fundamentals | Beginner\nProblem: Smart Text Processing Engine\nInput text and perform summarization, sentiment analysis, language detection and rewriting.\nPractice: OpenAI/Groq SDK, system and user messages, temperature, max tokens and API error",
+        "page_number": 2
+    },
+    {
+        "uuid": "b46f1e79-edd3-4161-be94-c8d75120bbf7",
+        "chunk_index": 1,
+        "text": "You should be able to explain it and reproduce the important parts.\n7. Final assessment \u2014 December 23\nAbility Expected outcome\nLLM applications Build an application using an LLM API from scratch.\nRAG Build and debug a complete RAG pipeline.\nTool calling Connect LLMs with external Python functions.\nLangGraph Design stateful workflows with conditional routing.\nEngineering Expose an AI application through FastAPI and test it.\n8. Rules for the 15 days\n\u007f No tutorial watching. Use official documentation when needed.\n\u007f Do not copy-paste Claude's entire implementation.\n\u007f Do not move to the next day's task without making a serious attempt at the current one.\n\u007f If stuck for 20 minutes, ask Claude for a hint rather than the complete solution.\n\u007f Maintain a list of bugs you encountered and how you fixed them.\n\u007f Push your code to GitHub daily.\n\u007f Prioritize reliable single-agent workflows before advanced multi-agent systems.\nFinal target\nBy December 23, aim to build small AI applications without",
+        "page_number": 7
+    },
+    {
+        "uuid": "b4ee5a9a-9eb6-4927-9011-82092e9aeab5",
+        "chunk_index": 1,
+        "text": "engineering decisions.\nCore approach\nUse Python and the OpenAI/Groq SDK, Pydantic, FastAPI, Qdrant and LangGraph. Use free tools and APIs where\npractical. Claude may help through detailed prompts in prompt.md, but you remain responsible for understanding,\nimplementing and testing the code.\nImportant mindset\nCompleting a course is not the same as being fluent. This plan prioritizes writing and debugging code over watching\nmore tutorials. Do not confuse generated code that runs with skills you",
+        "page_number": 1
+    },
+    {
+        "uuid": "b817cad7-3228-4c7f-bf68-a3a4e47fe74c",
+        "chunk_index": 2,
+        "text": "Quality Testing Framework\nCreate 20 question/expected-answer pairs for Day 9 and test whether the right documents are retrieved and whether\nanswers are relevant and supported by context.\nPractice: Retrieval precision/recall, MRR, faithfulness, answer relevance and evaluation datasets.\nModerate challenge: Change chunk size and top-k values and compare the results.\nDeliverable: A report showing where the RAG system succeeds and fails.\nStage 3 \u2014 Agent engineering | December 19\u201323\nBuild stateful, tool-using and controllable AI workflows.\nDay 11 \u2014 December 19 | LangGraph fundamentals | Beginner \u2192 Moderate\nProblem: Intelligent Query Router\nRoute a user's query to general knowledge, SQL-related questions or document-related questions.\nPractice: State, nodes, edges, START, END, conditional edges and state updates.\nModerate challenge: Maintain conversation history and route follow-up questions correctly.\nDeliverable: A working LangGraph router.",
+        "page_number": 4
+    },
+    {
+        "uuid": "baf39b8a-c9c6-4afd-ad6c-d43f146e380f",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 2\n1. Topics to prioritize\nDo not spend equal time on every topic from the playlist. Prioritize the building blocks used repeatedly in real AI\napplications.\nPriority Topics\nEssential LLM API, prompting and parameters; Pydantic and structured outputs; function calling; embeddings and semantic search; chunking and vector databases; RAG; LangGraph and state management.\nHigh Prompt chaining and streaming; FastAPI integration; agent evaluation and reliability.\nMedium MCP; multi-agent systems.\nWhy multi-agent systems are lower priority\nDo not build complex multi-agent systems before you can reliably build a single agent, use tools, manage state and\nevaluate outputs. More agents do not automatically make a system better.\n2. Daily two-hour structure\nTime Activity What to do\n0\u201315 min Recall Recall concepts from memory. Avoid immediately reopening the videos.\n15\u201330 min Design Understand requirements, sketch the flow and decide the data",
+        "page_number": 2
+    },
+    {
+        "uuid": "bbd4604d-8927-4877-837d-21ce72768db5",
+        "chunk_index": 6,
+        "text": "edges and state updates.\nModerate challenge: Maintain conversation history and route follow-up questions correctly.\nDeliverable: A working LangGraph router.",
+        "page_number": 4
+    },
+    {
+        "uuid": "c0aa94b5-5adb-408b-8d70-fc1d0fb4e5b6",
+        "chunk_index": 2,
+        "text": "You should be able to explain it and reproduce the important parts.\n7. Final assessment \u2014 December 23\nAbility Expected outcome\nLLM applications Build an application using an LLM API from scratch.\nRAG Build and debug a complete RAG pipeline.\nTool calling Connect LLMs with external Python functions.\nLangGraph Design stateful workflows with conditional routing.\nEngineering Expose an AI application through FastAPI and test it.\n8. Rules for the 15 days\n\u007f No tutorial watching. Use official",
+        "page_number": 7
+    },
+    {
+        "uuid": "c16c9796-fbf1-41a7-8783-d4c2e50d1810",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 5\nDay 12 \u2014 December 20 | Stateful workflows and human approval | Moderate\nProblem: Weekend mini-project: AI SQL Assistant\nUnderstand a natural-language SQL request, generate SQL, validate it, request human approval, execute the approved\nquery and explain the result.\nPractice: LangGraph state, conditional routing, checkpoints, interrupts and resuming execution.\nModerate challenge: Reject destructive SQL operations and retry invalid SQL generation.\nDeliverable: A SQL assistant with human-in-the-loop execution.\nUse SQLite with a sample database. Never give the agent unrestricted database access.\nDay 13 \u2014 December 21 | AI agents and reliability | Moderate\nProblem: Research Assistant Agent\nGive the agent tools to search a local knowledge base, calculate, read text files and summarize findings. It should\nchoose tools based on the request.\nPractice: Agent loop, tool selection, observations, stopping conditions and error handling.\nModerate",
+        "page_number": 5
+    },
+    {
+        "uuid": "c3c824a7-2007-4738-9060-6201bfb105b0",
+        "chunk_index": 4,
+        "text": "from AI application.\nDeliverable: A working local MCP server and client.\nDay 15 \u2014 December 23 | Integration and assessment | Moderate \u2192 Challenging\nProblem: AI Knowledge Assistant API\nCombine FastAPI, Qdrant RAG, LangGraph routing, calculation tool calling, Pydantic structured responses and source\nreferences.\nPractice: Integration, error handling, logging and independent testing.\nModerate challenge: Make the components work correctly together; do not add multi-agent architecture just to make",
+        "page_number": 5
+    },
+    {
+        "uuid": "c528c1dd-152e-4304-b153-833333d2e19e",
+        "chunk_index": 4,
+        "text": "fixed them.\n\u007f Push your code to GitHub daily.\n\u007f Prioritize reliable single-agent workflows before advanced multi-agent systems.\nFinal target\nBy December 23, aim to build small AI applications without needing someone to walk you through every line of code.\nThe meaningful outcome is not finishing another playlist; it is being able to design, implement, debug, test and explain\nworking AI systems.",
+        "page_number": 7
+    },
+    {
+        "uuid": "d6bba9ff-3569-4f20-9b51-b6dee314e943",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 3\nDay 3 \u2014 December 11 | Prompt engineering and chaining | Beginner \u2192 Moderate\nProblem: AI Customer Support Ticket Processor\nFor a customer complaint: classify it, identify urgency, extract the issue, generate a response and recommend the next\naction.\nPractice: Prompt templates, few-shot examples, structured prompts and sequential LLM calls.\nModerate challenge: Make each step dynamically depend on the previous step's output.\nDeliverable: A multi-step",
+        "page_number": 3
+    },
+    {
+        "uuid": "d74ca7ea-eaf1-41ed-9c38-d74d4d45f777",
+        "chunk_index": 1,
+        "text": "Make each step dynamically depend on the previous step's output.\nDeliverable: A multi-step processing pipeline.\nDay 4 \u2014 December 12 | Function calling and tools | Moderate\nProblem: Personal Expense Assistant\nSupport requests such as 'Add \u25a0500 for groceries', 'How much did I spend this week?' and 'Show my highest expense\ncategory.'\nPractice: Implement add_expense(), get_expenses(), calculate_total() and get_highest_category(); learn tool schemas,\ntool execution and returning tool results to the",
+        "page_number": 3
+    },
+    {
+        "uuid": "de3410f2-b174-459b-b8dc-9d2f2330ba77",
+        "chunk_index": 4,
+        "text": "OpenAI/Groq SDK, system and user messages, temperature, max tokens and API error handling.\nModerate challenge: Create a configurable model client that switches between tasks without duplicating API code.\nDeliverable: llm_client.py and text_processor.py.\nDay 2 \u2014 December 10 | Pydantic and structured outputs | Beginner \u2192 Moderate\nProblem: AI Resume Information Extractor\nExtract name, email, skills, work experience, education and years of experience from plain-text resumes.\nPractice: Pydantic",
+        "page_number": 2
+    },
+    {
+        "uuid": "e12d3f50-1750-46d8-9526-80c6ba8b3929",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 5\nDay 12 \u2014 December 20 | Stateful workflows and human approval | Moderate\nProblem: Weekend mini-project: AI SQL Assistant\nUnderstand a natural-language SQL request, generate SQL, validate it, request human approval, execute the approved\nquery and explain the result.\nPractice: LangGraph state, conditional routing, checkpoints, interrupts and resuming execution.\nModerate challenge: Reject destructive SQL operations and retry invalid SQL",
+        "page_number": 5
+    },
+    {
+        "uuid": "e1a5790c-12f2-4d92-a132-96675b9ca311",
+        "chunk_index": 5,
+        "text": "showing where the RAG system succeeds and fails.\nStage 3 \u2014 Agent engineering | December 19\u201323\nBuild stateful, tool-using and controllable AI workflows.\nDay 11 \u2014 December 19 | LangGraph fundamentals | Beginner \u2192 Moderate\nProblem: Intelligent Query Router\nRoute a user's query to general knowledge, SQL-related questions or document-related questions.\nPractice: State, nodes, edges, START, END, conditional edges and state updates.\nModerate challenge: Maintain conversation history and route follow-up",
+        "page_number": 4
+    },
+    {
+        "uuid": "e2f2e4b0-f0e1-4dac-a521-01fae7c49133",
+        "chunk_index": 5,
+        "text": "Make the components work correctly together; do not add multi-agent architecture just to make it\nlook advanced.\nDeliverable: A working, independently runnable AI application.",
+        "page_number": 5
+    },
+    {
+        "uuid": "e3cb755c-c3c3-40e2-a6ce-bcb4aa9ad0f9",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 1\n15-Day AI Engineering\nPractical Bootcamp\nA hands-on coding plan | December 9\u201323, 2026\n15 DAYS\nPractice period\n2 HOURS / DAY\nDaily commitment\n30 HOURS\nTotal practice\nPurpose\nTurn playlist-level familiarity into implementation fluency: the ability to start from a blank Python file, design a solution,\nbuild it, debug it, test edge cases and explain the engineering decisions.\nCore approach\nUse Python and the OpenAI/Groq SDK, Pydantic, FastAPI, Qdrant",
+        "page_number": 1
+    },
+    {
+        "uuid": "e809158b-5d89-4f6b-817b-d7b1b0b26d2b",
+        "chunk_index": 5,
+        "text": "generation, vector similarity, cosine similarity and semantic search.\nModerate challenge: Compare keyword search with semantic search and identify where each fails.\nDeliverable: A semantic search engine.",
+        "page_number": 3
+    },
+    {
+        "uuid": "ec2b294e-f40f-44b9-9568-8b089388ef45",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 6\n4. Claude workflow using prompt.md\nUse Claude as a senior engineer and reviewer, not as the person doing the assignment. Keep one folder per day.\nAI-Engineering-Practice/\n\u25a0\u25a0\u25a0 Day01-LLM-Fundamentals/\n\u25a0 \u25a0\u25a0\u25a0 prompt.md\n\u25a0 \u25a0\u25a0\u25a0 main.py\n\u25a0 \u25a0\u25a0\u25a0 README.md\n\u25a0\u25a0\u25a0 Day02-Pydantic/\n\u25a0 \u25a0\u25a0\u25a0 prompt.md\n\u25a0 \u25a0\u25a0\u25a0 main.py\n\u25a0 \u25a0\u25a0\u25a0 README.md\n\u25a0\u25a0\u25a0 Day03-Prompt-Chaining/\n\u25a0 \u25a0\u25a0\u25a0 ...\n\u25a0\u25a0\u25a0 Day15-Final-Project/\nReusable prompt.md template\n# Problem Statement\n[Paste today's problem",
+        "page_number": 6
+    },
+    {
+        "uuid": "f1fec401-badf-46bf-8550-701cc6e36d52",
+        "chunk_index": 5,
+        "text": "work experience, education and years of experience from plain-text resumes.\nPractice: Pydantic BaseModel, Field, validators, nested models, JSON parsing and validation.\nModerate challenge: Handle missing fields, incorrect formats and invalid LLM responses; implement retry logic.\nDeliverable: A validated resume extraction pipeline.",
+        "page_number": 2
+    },
+    {
+        "uuid": "f6718357-182a-4c64-80dc-f8335d0e1b57",
+        "chunk_index": 0,
+        "text": "15-Day AI Engineering Practical Bootcamp Page 6\n4. Claude workflow using prompt.md\nUse Claude as a senior engineer and reviewer, not as the person doing the assignment. Keep one folder per day.\nAI-Engineering-Practice/\n\u25a0\u25a0\u25a0 Day01-LLM-Fundamentals/\n\u25a0 \u25a0\u25a0\u25a0 prompt.md\n\u25a0 \u25a0\u25a0\u25a0 main.py\n\u25a0 \u25a0\u25a0\u25a0 README.md\n\u25a0\u25a0\u25a0 Day02-Pydantic/\n\u25a0 \u25a0\u25a0\u25a0 prompt.md\n\u25a0 \u25a0\u25a0\u25a0 main.py\n\u25a0 \u25a0\u25a0\u25a0 README.md\n\u25a0\u25a0\u25a0 Day03-Prompt-Chaining/\n\u25a0 \u25a0\u25a0\u25a0 ...\n\u25a0\u25a0\u25a0 Day15-Final-Project/\nReusable prompt.md template\n# Problem Statement\n[Paste today's problem statement]\n# My Requirements\n1. Use Python.\n2. Use the relevant frameworks and libraries.\n3. Follow clean code principles.\n4. Keep the implementation beginner-friendly but production-conscious.\n5. Separate business logic from API/LLM logic.\n6. Add proper error handling.\n7. Use environment variables for API keys.\n8. Include test cases.\n# How I Want You To Help\n1. First explain the problem and requirements.\n2. Suggest the architecture and folder structure.\n3. Identify the important concepts I need to",
+        "page_number": 6
+    },
+    {
+        "uuid": "fa1a449f-58f3-4c0e-a230-ddf37d913305",
+        "chunk_index": 3,
+        "text": "improvements without rewriting everything.\n9. Finally, give me edge cases to test.\n# Learning Objective\nI should be able to explain every function and independently recreate the important parts of this\nimplementation.\nRecommended Claude interaction loop\n\u007f Write the day's problem statement in prompt.md.\n\u007f Ask Claude to clarify requirements and propose architecture, not to generate the complete solution.\n\u007f Attempt the implementation yourself.\n\u007f If stuck, request a hint or a focused explanation.\n\u007f",
+        "page_number": 6
+    },
+    {
+        "uuid": "fcd2788e-dd50-4221-8107-63d3bcab4be4",
+        "chunk_index": 2,
+        "text": "OpenAI/Groq SDK, system and user messages, temperature, max tokens and API error handling.\nModerate challenge: Create a configurable model client that switches between tasks without duplicating API code.\nDeliverable: llm_client.py and text_processor.py.\nDay 2 \u2014 December 10 | Pydantic and structured outputs | Beginner \u2192 Moderate\nProblem: AI Resume Information Extractor\nExtract name, email, skills, work experience, education and years of experience from plain-text resumes.\nPractice: Pydantic BaseModel, Field, validators, nested models, JSON parsing and validation.\nModerate challenge: Handle missing fields, incorrect formats and invalid LLM responses; implement retry logic.\nDeliverable: A validated resume extraction pipeline.",
+        "page_number": 2
+    },
+    {
+        "uuid": "ff9e1333-51f3-4f04-ba22-6f4290d01975",
+        "chunk_index": 1,
+        "text": "challenge: Compare fixed-size and recursive chunking on the same document.\nDeliverable: A reusable document_processor.py.\nDay 8 \u2014 December 16 | Qdrant and vector databases | Moderate\nProblem: Personal Knowledge Storage System\nCreate a Qdrant collection, store document embeddings and metadata, search similar documents and filter results by\nmetadata.\nPractice: Collections, points, payloads, upsert, search, filtering and persistence.\nModerate challenge: Store documents for different users and",
+        "page_number": 4
+    }
+]
